@@ -14,4 +14,3 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://selimisme.lovable.app/sitemap.xml
